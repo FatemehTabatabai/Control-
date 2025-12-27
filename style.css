@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.div-top{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+        font-family: sans-serif;
+        gap: 10px;
+}
+span{
+    font-size: 4rem;
+}
+.s2{
+   font-size: 6rem; 
+}
+.div-btn{
+    display: flex;
+    gap: 5px;
+}
+.btn1{
+    background-color: #dc3545;
+    border: none;
+    width: 40px;
+    height: 38px;
+     border-radius: 8px;
+}
+.btn2{
+    width: 67px;
+    height: 38px;
+     border-radius: 8px;
+     border: none;
+     background-color: #6c757d;
+     color: white;
+}
+.btn3{
+     width: 40px;
+    height: 38px;
+    background-color: #198754;
+   border: none;
+   border-radius: 8px;
+}
